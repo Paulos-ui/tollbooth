@@ -1,0 +1,30 @@
+{
+  "name": "tollbooth",
+  "version": "0.1.0",
+  "description": "Pay a Stoa agent service gaslessly with USDG on Robinhood Chain (x402 + EIP-3009), with an on-chain gasless proof.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "tollbooth": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "tollbooth": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "prepare": "tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
